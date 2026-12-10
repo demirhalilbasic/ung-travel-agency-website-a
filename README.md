@@ -13,7 +13,7 @@ Team 2 (Development) builds the landing page of a fictional travel agency twice:
 | Dijana Radovanović | [@dijanar99](https://github.com/dijanar99) | "We Offer Best Services", Top Destinations |
 | Dženan Konjić | [@Dzenooo](https://github.com/Dzenooo) | Booking section (3 easy steps + trip card) |
 | Dušan Đilas | [@dusandjilas](https://github.com/dusandjilas) | Hero banner, testimonials |
-| Uroš Janković | *to be added* | Newsletter section, footer with links and social icons |
+| Uroš Janković | [@UrosJankovic477](https://github.com/UrosJankovic477) | Newsletter section, footer with links and social icons |
  
 ## Rules for this repository
  
